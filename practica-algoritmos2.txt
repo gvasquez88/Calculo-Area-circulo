@@ -1,0 +1,29 @@
+--------------------------------
+Problematica:
+Calcular el area de un circulo conociendo el radio
+--------------------------------
+
+--------------------------------
+Algoritmo:
+1- Pedir ingresar al usuario el readio de un circulo
+2- Calcular el area de un circulo con la formula area = PI*r^2
+3- Mostrar el resultado al usuario
+--------------------------------
+
+--------------------------------
+Pseudocodigo:
+
+Inicio
+
+    # Paso1: Pedir ingresar el radio de un circulo 
+    Mostrar mensaje: "Por favor ingrese el radio de un circulo"
+    Leer el dato ingresado y asignarlo a la variable radio
+
+    # Paso2:Calcular el area de un circulo con la formula area = PI*r^2
+    Asignar a la variable area el calculo de la formula PI*r^2
+
+    # Paso3: Mostrar el resultado al usuario
+    Mostrar mensaje: " El area del circulo con radio", radio, "es", area
+Fin
+--------------------------------
+
